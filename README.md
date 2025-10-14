@@ -1,7 +1,6 @@
 # classes.py
 
-python```
-    
+```python
     from abc import ABC, abstractmethod
     
     class Animal(ABC):
@@ -53,8 +52,7 @@ python```
 ---
 # funcoes.py
 
-python```
-
+```python
     from classes import *
     
     def interagir_no_zoologico(animais):
@@ -72,13 +70,9 @@ python```
 ```
 
 # app.py
-python```
+```python
 
     from classes import *
     from funcoes import *
     
     interagir_no_zoologico(([leao, pinguim, aguia]))
-  
-```
-
-
