@@ -10,6 +10,6 @@ leao = Leao("Leão", 12)
 pinguim = Pinguim("Falcon", 23)
 aguia = Aguia("Zen", 8)
 
-interagir_no_zoologico(leao, pinguim, aguia)
+interagir_no_zoologico([leao, pinguim, aguia])
 
 
