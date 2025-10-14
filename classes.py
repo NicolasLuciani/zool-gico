@@ -10,7 +10,7 @@ class Animal(ABC):
         return "Ruído!"
 
     def descrever(self):
-        return f"Nome: {self.__nome} s\n|Idade: {self.__idade}"
+        return f"Nome: {self.__nome} \n|Idade: {self.__idade}"
     
 class IVoador(ABC):
     @abstractmethod
