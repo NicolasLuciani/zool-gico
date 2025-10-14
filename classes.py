@@ -7,10 +7,10 @@ class Animal(ABC):
 
     @abstractmethod
     def emitir_som(self):
-        pass
+        return "Ruído!"
 
     def descrever(self):
-        return f"Nome: {self.__nome} |Idade: {self.__idade}"
+        return f"Nome: {self.__nome} s\n|Idade: {self.__idade}"
     
 class IVoador(ABC):
     @abstractmethod
@@ -23,10 +23,12 @@ class INadador(ABC):
         pass
 
 class Mamifero(Animal):
-    pass
+    def __init__(self, nome, idade):
+        super().__init__(nome, idade)
 
 class Ave(Animal):
-    pass
+    def __init__(self, nome, idade):
+        super().__init__(nome, idade)
 
 class Leao(Mamifero):
     def emitir_som(self):
